@@ -1,0 +1,5 @@
+{
+  "name": "CodeLens AI Playground",
+  "description": "A high-performance code visualization and explanation tool. Transform complex logic into interactive D3 flowcharts, line-by-line breakdowns, and Big O analysis using the reasoning power of Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
